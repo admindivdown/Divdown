@@ -28,5 +28,4 @@ border:1px solid #e5e7eb;border-radius:6px;text-align:center;text-decoration:non
 /* === MENU MUNCUL DI ATAS === */
 .menu-dropdown.show-menu{display:block;top:auto;bottom:39px;left:-14px}
 .topbar:has(.menu-dropdown.show-menu){margin-top:102px}
-
 @media(max-width:380px){.menu-dropdown{left:-14px;width:calc(100vw - 2px);max-width:calc(100vw - 2px)}.menu-grid{gap:3px}.menu-box{padding:9px 2px;font-size:10px}.menu-box strong{font-size:11px}}
